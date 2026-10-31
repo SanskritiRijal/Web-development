@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Flexbox</title>
+    <style>
+        h1 {
+            text-align: center;
+            font-family: ;
+        }
+        .container {
+            height: 300px;
+            background-color: beige;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 50px;
+        }
+        .item {
+            background-color: rgb(166, 79, 79);
+            color: white;
+            padding: 50px;
+            margin: 10px;
+            border: solid 2px rgb(166, 79, 79);
+            border-radius: 15px;
+        }
+        .position {
+            position: absolute;
+            right: 10px;
+            bottom: 100px;
+            background-color: rgb(229, 62, 62);
+            padding: 7px;
+            border: solid 2px rgb(229, 62, 62);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Flexbox</h1> 
+    <div class="container">
+        <div class="item">1. Me</div>
+        <div class="item">2. Myself</div>
+        <div class="item">3. I</div>
+    </div>
+    <div class="position">Escape?</div>
+</body>
+</html>
