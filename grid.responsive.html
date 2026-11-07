@@ -1,0 +1,40 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid and responsive designing</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            column-gap: 40px;
+        }
+        .item {
+            background-color: aquamarine;
+            padding: 20px;
+            margin: 10px;
+        }
+        @media(max-width: 900px) {
+            .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            column-gap: 30px;
+        }
+        }
+        @media(max-width: 600px) {
+            .container {
+            display: grid;
+            grid-template-columns: 1fr;
+            column-gap: 20px;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+    </div>
+</body>
+</html>
