@@ -1,0 +1,71 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+    line-height:1.6;
+    background-color: lightgray;
+}
+header{
+    background-color: white;
+    padding:20px 8%;
+}
+.logo{
+   color: rgb(85, 85, 211);
+   font-family: 'Courier New', Courier, monospace;
+   font-size: 40px;
+}
+.navbar{
+    display: flex;
+    align-items:center;
+    justify-content:space-between;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap:20px;
+}
+.nav-links a{
+    text-decoration: none;
+    color:black;
+    font-weight: bold;
+}
+.nav-links a:hover{
+    color: rgb(85, 85, 211);
+}
+.hero{
+    padding: 60px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hero-content{
+    max-width: 550px;
+}
+.welcome{
+    font-family:'Courier New', Courier, monospace;
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: rgb(85, 85, 211);
+    font-weight: bold;
+}
+.hero-content p{
+    margin-bottom: 30px;
+}
+.btn{
+    color: white;
+    padding: 15px 20px 15px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    background-color: rgb(85, 85, 211);
+}
+hero-content a:hover{
+    background-color: darkblue;
+}
+img{
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
+}
